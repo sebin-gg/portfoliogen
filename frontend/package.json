@@ -16,7 +16,7 @@
     "react": "^19.1.0",
     "react-confetti": "^6.4.0",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^7.6.1"
+    "react-router-dom": "^7.18.7"
   },
   "engines": {
     "node": "22.x"
